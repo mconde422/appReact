@@ -131,6 +131,15 @@ cd ../Application-de-Gestion-de-Produits-Complete
 npm run dev
 ```
 
+## 📚 Documentation détaillée
+
+Consultez la documentation complète par projet dans le dossier `docs/`:
+
+- [📝 Application ToDo](docs/application-todo.md)
+- [🌤️ Application Météo](docs/application-meteo.md)
+- [🏪 Application de Gestion de Produits](docs/application-produits.md)
+- [🎯 Projet Final](docs/projet-final.md)
+
 ## 📱 Fonctionnalités Communes
 
 ### Interface Utilisateur
